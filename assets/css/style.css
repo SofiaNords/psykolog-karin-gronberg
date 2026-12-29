@@ -432,6 +432,11 @@ footer {
 
 
 @media (max-width: 768px) {
+    .service-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
     .rounded-image {
         width: 250px;
         height: 250px;
@@ -443,6 +448,20 @@ footer {
 
     .card {
         min-height: 400px;
+    }
+
+    .card-img-top {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .card-body .card-title {
+        margin-bottom: 10px;
+    }
+
+    #serviceModal .modal-dialog {
+        max-width: none;
+        margin: 0.75rem;
     }
 
     .booking iframe {
