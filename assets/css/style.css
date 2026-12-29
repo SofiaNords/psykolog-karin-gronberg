@@ -205,6 +205,10 @@ p {
     list-style-type: decimal;
 }
 
+#serviceModal .modal-dialog {
+    max-width: 900px;
+}
+
 .btn {
     background-color: rgba(50, 50, 50, 50);
     border-color: rgba(50, 50, 50, 50);
