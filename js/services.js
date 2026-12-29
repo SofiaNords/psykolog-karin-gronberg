@@ -53,7 +53,7 @@ const services = [
         Jag är legitimerad psykolog med lång erfarenhet av psykologisk bedömning och behandling. Hos mig möts du av ett varmt, respektfullt och professionellt bemötande där du kan känna dig trygg. Som legitimerad psykolog omfattas jag av hälso- och sjukvårdens regler och har tystnadsplikt.
         <br>
         <br>
-        45 minuters samtal - 1300 kr
+        45 minuters samtal - 1450 kr
         `,
     },
     {
@@ -118,7 +118,7 @@ const services = [
         Jag är legitimerad psykolog med lång erfarenhet av psykologisk bedömning och behandling av barn och ungdomar. Hos mig möts både ungdomar och föräldrar av ett varmt, respektfullt och professionellt bemötande. Mitt mål är att skapa en trygg miljö där det känns lättare att prata om det som är svårt. Som legitimerad psykolog omfattas jag av hälso- och sjukvårdens regler och har tystnadsplikt.
         <br>
         <br>
-        45 minuters samtal - 1300 kr
+        45 minuters samtal - 1450 kr
         `,
     },
     {
@@ -177,7 +177,7 @@ const services = [
             Jag är legitimerad psykolog med lång erfarenhet av att hjälpa människor utvecklas, hantera utmaningar och skapa hållbara förändringar. Hos mig möts du av ett professionellt, varmt och respektfullt bemötande. Som legitimerad psykolog omfattas jag av hälso- och sjukvårdens regler och har tystnadsplikt.
             <br>
             <br>
-            45 minuters samtal 1300 kr.</br></br>
+            45 minuters samtal 1450 kr.</br></br>
         `
     }
 ]
