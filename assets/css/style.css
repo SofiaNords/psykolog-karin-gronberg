@@ -186,19 +186,23 @@ p {
 }
 
 #modalDescription {
-    display: flex;
-    flex-direction: column;
     justify-content: left;
     text-align: start;
 }
 
-#modalDescription ul {
+#modalDescription ul,
+#modalDescription ol {
     margin-top: 10px;
-    /* Lägg till lite avstånd före punktlistan */
-    list-style-type: disc;
-    /* Gör punktlistan tydlig */
+    margin-bottom: 20px;
     padding-left: 25px;
-    /* Lägg till indrag för listan */
+}
+
+#modalDescription ul {
+    list-style-type: disc;
+}
+
+#modalDescription ol {
+    list-style-type: decimal;
 }
 
 .btn {

@@ -184,13 +184,58 @@ const services = [
         id: 4,
         name: "Handledning",
         breifDescription: `
-            Textinnehåll för Handledning kommer att läggas till här.
+            Handledning för individer, grupper och verksamheter
+            <br>
+            <br>
+            Jag erbjuder professionell handledning som legitimerad psykolog i Lidköping och Skaraborg, samt digitalt i hela landet. Genom individuella samtal, grupphandledning och chefshandledning stöttar jag yrkesverksamma inom bland annat hälso- och sjukvård, socialtjänst, skola och omsorg.
+            <br>
+            <br>
+            Med ett strukturerat, reflekterande och evidensbaserat arbetssätt skapar vi utrymme för ökad trygghet i yrkesrollen, professionell utveckling och ett hållbart arbetsliv – alltid anpassat efter era unika behov.
         `,
         description: `
-            <strong>Textinnehåll för Handledning</strong>
+            <strong>Handledning med legitimerad psykolog</strong>
+            <br>
+            Att arbeta med människor innebär ofta att möta komplexa situationer, höga krav och känslomässiga utmaningar. Handledning ger en nödvändig möjlighet att stanna upp, reflektera och få nya perspektiv på både det egna arbetet och mötet med andra.
             <br>
             <br>
-            Denna tjänst kommer att innehålla mer information om upplägg, målgrupp och pris.
+            Handledningen fungerar också som en viktig avlastning i ett emotionellt krävande yrke. Att sätta ord på svåra situationer tillsammans med en utomstående psykolog minskar känslan av ensamhet i yrkesrollen, förebygger stress och stärker förutsättningarna för att orka och må bra över tid.
+            <br>
+            <br>
+            <strong>Vad kan handledningen innehålla?</strong>
+            <br>
+            Upplägget utformas alltid efter deltagarnas behov och verksamhetens förutsättningar. Vanliga fokusområden är:
+            <ul>
+                <li>Komplexa ärenden: Reflektion kring svåra klient- eller elevärenden och yrkesmässiga dilemman.</li>
+                <li>Bemötande och gränssättning: Förhållningssätt i mötet med människor i utsatta livssituationer.</li>
+                <li>Grupprocesser och samarbete: Kommunikation, rollfördelning och psykologisk trygghet i arbetsgruppen.</li>
+                <li>Hållbart arbetsliv: Hantering av stress, emotionell belastning och återhämtning.</li>
+                <li>Yrkesroll och ledarskap: Utveckling av professionell kompetens och trygghet i rollen.</li>
+            </ul>
+            <strong>Olika former av handledning</strong>
+            <br>
+            Beroende på uppdragets karaktär erbjuder jag både individuell handledning, personal- och grupphandledning samt chefshandledning med olika inriktningar:
+            <ul>
+                <li>Klinisk handledning (KBT, ACT &amp; MI): För behandlare och vårdpersonal med fokus på psykologisk bedömning, behandling och professionellt bemötande utifrån evidensbaserade metoder.</li>
+                <li>Pedagogisk handledning: För personal inom exempelvis skola, socialtjänst och omsorg. Fokus ligger på lärande i vardagen, bemötandefrågor och hur kunskap omsätts i praktiken.</li>
+                <li>Chefshandledning och ledarskap: Stöd för chefer och ledare som vill utveckla sin kommunikation, hantera komplexa personalfrågor och bygga ett tryggt, flexibelt och hållbart ledarskap.</li>
+            </ul>
+            <strong>Mitt arbetssätt</strong>
+            <br>
+            Som legitimerad psykolog kombinerar jag klinisk erfarenhet och psykologisk kunskap med ett strukturerat och utvecklingsinriktat arbetssätt. Jag lägger stor vikt vid att skapa ett tillåtande samtalsklimat där det är tryggt att utforska osäkerhet och pröva nya perspektiv. Målet är att handledningen ska vara både fördjupande och konkret – så att insikterna gör direkt nytta i ert dagliga arbete.
+            <br>
+            <br>
+            <strong>Så går det till</strong>
+            <ol>
+                <li>Inledande dialog: Vi börjar med ett kostnadsfritt samtal där vi går igenom era behov, önskemål och förutsättningar.</li>
+                <li>Gemensam planering: Vi sätter tydliga mål och bestämmer upplägg. Vanligtvis ses vi 1–2 gånger i månaden (90–180 minuter per tillfälle).</li>
+                <li>Genomförande och uppföljning: Vi startar handledningen utifrån era mål och utvärderar löpande för att säkerställa att innehållet ger rätt effekt.</li>
+            </ol>
+            <strong>Handledning på plats i Skaraborg eller digitalt</strong>
+            <br>
+            Jag tar uppdrag från både offentliga och privata verksamheter. Vi kan ses på plats hos er, i mina lokaler i Lidköping, eller digitalt via videosamtal oavsett var i landet ni befinner er.
+            <br>
+            <br>
+            Vill du veta mer? Välkommen att kontakta mig för en förutsättningslös dialog om hur handledning kan stärka dig, din arbetsgrupp eller din verksamhet.
         `
     },
     {
