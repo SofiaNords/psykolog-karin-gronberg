@@ -179,5 +179,31 @@ const services = [
             <br>
             45 minuters samtal 1450 kr.</br></br>
         `
+    },
+    {
+        id: 4,
+        name: "Handledning",
+        breifDescription: `
+            Textinnehåll för Handledning kommer att läggas till här.
+        `,
+        description: `
+            <strong>Textinnehåll för Handledning</strong>
+            <br>
+            <br>
+            Denna tjänst kommer att innehålla mer information om upplägg, målgrupp och pris.
+        `
+    },
+    {
+        id: 5,
+        name: "Föreläsningar & Workshops",
+        breifDescription: `
+            Textinnehåll för Föreläsningar & Workshops kommer att läggas till här.
+        `,
+        description: `
+            <strong>Textinnehåll för Föreläsningar & Workshops</strong>
+            <br>
+            <br>
+            Denna tjänst kommer att innehålla mer information om upplägg, ämnen och bokning.
+        `
     }
 ]

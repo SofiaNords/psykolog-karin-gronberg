@@ -125,6 +125,10 @@ body {
     margin-top: 60px;
 }
 
+#serviceList {
+    justify-content: center;
+}
+
 .card {
     background-color: rgba(255, 255, 255, 0.7);
     border-radius: 25px;
