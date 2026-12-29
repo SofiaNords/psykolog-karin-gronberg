@@ -34,3 +34,5 @@ function openModal(index) {
   document.getElementById("modalDescription").innerHTML = service.description;
   document.getElementById("serviceModalLabel").textContent = service.name;
 }
+
+document.getElementById("copyright-year").textContent = new Date().getFullYear();
