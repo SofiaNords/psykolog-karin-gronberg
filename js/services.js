@@ -182,7 +182,7 @@ const services = [
     },
     {
         id: 4,
-        name: "Handledning",
+        name: "Handledning för individer, grupper och verksamheter",
         breifDescription: `
             Handledning för individer, grupper och verksamheter
             <br>
@@ -240,15 +240,47 @@ const services = [
     },
     {
         id: 5,
-        name: "Föreläsningar & Workshops",
+        name: "Föreläsningar, workshops och utbildning inom psykologi",
         breifDescription: `
-            Textinnehåll för Föreläsningar & Workshops kommer att läggas till här.
+            Föreläsningar, workshops och utbildning inom psykologi
+            <br>
+            <br>
+            Jag erbjuder inspirerande och kunskapshöjande föreläsningar och workshops för arbetsplatser, skolor, organisationer och föreningar i Lidköping, Skaraborg och resten av landet.
+            <br>
+            <br>
+            Med utgångspunkt i aktuell psykologisk forskning och klinisk erfarenhet förmedlar jag konkreta verktyg som stärker psykisk hälsa, samarbete och ett hållbart arbetsliv. Innehåll och upplägg skräddarsys alltid efter er målgrupp och era aktuella behov.
         `,
         description: `
-            <strong>Textinnehåll för Föreläsningar & Workshops</strong>
+            <strong>Kunskap som gör skillnad i praktiken</strong>
+            <br>
+            En bra föreläsning eller utbildning ska inte bara inspirera för stunden, utan också ge nya perspektiv och hållbara arbetssätt över tid. Som legitimerad psykolog har jag bred klinisk erfarenhet och god inblick i arbetslivets krav och utmaningar. Jag strävar alltid efter att göra psykologisk kunskap tillgänglig, levande och relevant för just er verksamhet.
             <br>
             <br>
-            Denna tjänst kommer att innehålla mer information om upplägg, ämnen och bokning.
+            <strong>Exempel på teman och innehåll</strong>
+            <br>
+            Varje utbildningsinsats utformas efter er målgrupp, era behov och det sammanhang ni verkar i. Exempel på efterfrågade områden är:
+            <ul>
+                <li>Stress och hållbart arbetsliv: Förebyggande strategier, återhämtning och hantering av emotionell belastning.</li>
+                <li>Psykisk hälsa och ohälsa: Ökad kunskap för chefer och medarbetare om hur man uppmärksammar och bemöter psykisk ohälsa på arbetsplatsen.</li>
+                <li>Bemötande och kommunikation: Professionellt förhållningssätt och gränssättning i mötet med klienter, elever, patienter eller kunder.</li>
+                <li>Grupprocesser och psykologisk trygghet: Hur vi bygger välfungerande team, samarbete och ett tillåtande arbetsklimat.</li>
+                <li>Psykologiska perspektiv på beteenden: Förståelse för mänskliga reaktioner vid förändring, kris och höga krav.</li>
+            </ul>
+            <strong>Föreläsning, halvdagsutbildning eller workshop?</strong>
+            <br>
+            Beroende på vad ni vill uppnå kan vi lägga upp insatsen på olika sätt:
+            <ul>
+                <li>Inspirationsföreläsning (1–2 timmar): Ett kunskapshöjande och engagerande pass som väcker tankar och skapar gemensam förståelse, exempelvis på en konferens eller planeringsdag.</li>
+                <li>Interaktiv workshop: Ett praktiskt upplägg där vi varvar teori med reflektion, gruppdiskussioner och övningar kopplade till er egen vardag.</li>
+                <li>Skräddarsydd utbildning: Fördjupande insatser över en halv- eller heldag, eller en serie träffar för långsiktig kompetensutveckling.</li>
+            </ul>
+            <strong>Så går det till</strong>
+            <ol>
+                <li>Behovsanalys: Vi börjar med ett samtal där ni beskriver er verksamhet, målgruppen och vad ni hoppas att insatsen ska leda till.</li>
+                <li>Skräddarsytt förslag: Jag tar fram ett förslag på innehåll, upplägg och tidsomfattning anpassat efter era önskemål.</li>
+                <li>Genomförande: Utbildningen eller föreläsningen hålls på plats hos er i Lidköping, Skaraborg eller övriga landet – alternativt digitalt.</li>
+            </ol>
+            Planerar ni en utbildningsdag eller föreläsning? Välkommen att höra av dig för ett förutsättningslöst samtal så bollar vi idéer och tar fram ett upplägg som passar er.
         `
     }
 ]
