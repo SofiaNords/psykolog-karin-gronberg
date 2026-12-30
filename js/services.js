@@ -180,6 +180,7 @@ const services = [
             45 minuters samtal 1450 kr.</br></br>
         `
     },
+    /*
     {
         id: 4,
         name: "Handledning för individer, grupper och verksamheter",
@@ -283,4 +284,5 @@ const services = [
             Planerar ni en utbildningsdag eller föreläsning? Välkommen att höra av dig för ett förutsättningslöst samtal så bollar vi idéer och tar fram ett upplägg som passar er.
         `
     }
+    */
 ]
