@@ -1,8 +1,6 @@
 function displayServices() {
   const serviceList = document.getElementById("serviceList");
 
-  console.log("serviceList");
-
   services.forEach((service, index) => {
     const serviceCard = document.createElement("div");
 
@@ -10,7 +8,7 @@ function displayServices() {
 
     serviceCard.innerHTML = `
         <div class="card">
-          <img src="${service.image}" class="card-img-top" alt="${service.name}">    
+          ${service.image ? `<img src="${service.image}" class="card-img-top" alt="${service.name}">` : ""}
           <div class="card-body">
             <h3 class="card-title">${service.name}</h3>
             <p>${service.breifDescription}</p>
@@ -34,3 +32,5 @@ function openModal(index) {
   document.getElementById("modalDescription").innerHTML = service.description;
   document.getElementById("serviceModalLabel").textContent = service.name;
 }
+
+document.getElementById("copyright-year").textContent = new Date().getFullYear();

@@ -13,6 +13,21 @@ body {
     max-width: 100%;
 }
 
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.65;
+}
+
 
 #navbar {
     background-color: white !important;
@@ -125,27 +140,40 @@ body {
     margin-top: 60px;
 }
 
+#serviceList {
+    justify-content: center;
+}
+
 .card {
     background-color: rgba(255, 255, 255, 0.7);
-    border-radius: 25px;
+    border: 1px solid rgba(50, 50, 50, 0.08);
+    border-radius: 16px;
     overflow: hidden;
+    height: 100%;
     min-height: 650px;
+    box-shadow: 0 4px 14px rgba(50, 50, 50, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .card-body {
     display: flex;
     flex-direction: column;
+    padding: 22px;
+}
+
+.card-body .card-title {
+    margin-bottom: 14px;
 }
 
 .card-body .d-flex {
     margin-top: auto;
-    padding-bottom: 20px; 
+    padding-top: 18px;
+    padding-bottom: 4px;
 }
 
 .card:hover {
-    transform: scale(1.05) translateY(-10px);
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
-    opacity: 0.9;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(50, 50, 50, 0.14);
 }
 
 .card h3 {
@@ -158,25 +186,36 @@ body {
 }
 
 #modalDescription {
-    display: flex;
-    flex-direction: column;
     justify-content: left;
     text-align: start;
 }
 
-#modalDescription ul {
+#modalDescription ul,
+#modalDescription ol {
     margin-top: 10px;
-    /* Lägg till lite avstånd före punktlistan */
-    list-style-type: disc;
-    /* Gör punktlistan tydlig */
+    margin-bottom: 20px;
     padding-left: 25px;
-    /* Lägg till indrag för listan */
+}
+
+#modalDescription ul {
+    list-style-type: disc;
+}
+
+#modalDescription ol {
+    list-style-type: decimal;
+}
+
+#serviceModal .modal-dialog {
+    max-width: 900px;
 }
 
 .btn {
     background-color: rgba(50, 50, 50, 50);
     border-color: rgba(50, 50, 50, 50);
     color: white;
+    border-radius: 8px;
+    padding: 10px 18px;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .btn:hover {
@@ -192,6 +231,12 @@ body {
     align-items: center;
     flex-direction: column;
     text-align: center;
+    max-width: 900px;
+    padding: 20px 25px 40px;
+}
+
+.contact > p {
+    max-width: 700px;
 }
 
 .contact h2 {
@@ -373,6 +418,9 @@ body {
 
 footer {
     max-width: 100%;
+    margin-top: 40px;
+    padding: 30px 20px 20px;
+    border-top: 1px solid rgba(50, 50, 50, 0.12);
 }
 
 .company-info {
@@ -384,6 +432,11 @@ footer {
 
 
 @media (max-width: 768px) {
+    .service-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
     .rounded-image {
         width: 250px;
         height: 250px;
@@ -395,6 +448,20 @@ footer {
 
     .card {
         min-height: 400px;
+    }
+
+    .card-img-top {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .card-body .card-title {
+        margin-bottom: 10px;
+    }
+
+    #serviceModal .modal-dialog {
+        max-width: none;
+        margin: 0.75rem;
     }
 
     .booking iframe {

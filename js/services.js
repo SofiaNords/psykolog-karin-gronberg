@@ -53,7 +53,7 @@ const services = [
         Jag är legitimerad psykolog med lång erfarenhet av psykologisk bedömning och behandling. Hos mig möts du av ett varmt, respektfullt och professionellt bemötande där du kan känna dig trygg. Som legitimerad psykolog omfattas jag av hälso- och sjukvårdens regler och har tystnadsplikt.
         <br>
         <br>
-        45 minuters samtal - 1300 kr
+        45 minuters samtal - 1450 kr
         `,
     },
     {
@@ -118,7 +118,7 @@ const services = [
         Jag är legitimerad psykolog med lång erfarenhet av psykologisk bedömning och behandling av barn och ungdomar. Hos mig möts både ungdomar och föräldrar av ett varmt, respektfullt och professionellt bemötande. Mitt mål är att skapa en trygg miljö där det känns lättare att prata om det som är svårt. Som legitimerad psykolog omfattas jag av hälso- och sjukvårdens regler och har tystnadsplikt.
         <br>
         <br>
-        45 minuters samtal - 1300 kr
+        45 minuters samtal - 1450 kr
         `,
     },
     {
@@ -177,7 +177,112 @@ const services = [
             Jag är legitimerad psykolog med lång erfarenhet av att hjälpa människor utvecklas, hantera utmaningar och skapa hållbara förändringar. Hos mig möts du av ett professionellt, varmt och respektfullt bemötande. Som legitimerad psykolog omfattas jag av hälso- och sjukvårdens regler och har tystnadsplikt.
             <br>
             <br>
-            45 minuters samtal 1300 kr.</br></br>
+            45 minuters samtal 1450 kr.</br></br>
+        `
+    },
+    /*
+    {
+        id: 4,
+        name: "Handledning för individer, grupper och verksamheter",
+        breifDescription: `
+            Handledning för individer, grupper och verksamheter
+            <br>
+            <br>
+            Jag erbjuder professionell handledning som legitimerad psykolog i Lidköping och Skaraborg, samt digitalt i hela landet. Genom individuella samtal, grupphandledning och chefshandledning stöttar jag yrkesverksamma inom bland annat hälso- och sjukvård, socialtjänst, skola och omsorg.
+            <br>
+            <br>
+            Med ett strukturerat, reflekterande och evidensbaserat arbetssätt skapar vi utrymme för ökad trygghet i yrkesrollen, professionell utveckling och ett hållbart arbetsliv – alltid anpassat efter era unika behov.
+        `,
+        description: `
+            <strong>Handledning med legitimerad psykolog</strong>
+            <br>
+            Att arbeta med människor innebär ofta att möta komplexa situationer, höga krav och känslomässiga utmaningar. Handledning ger en nödvändig möjlighet att stanna upp, reflektera och få nya perspektiv på både det egna arbetet och mötet med andra.
+            <br>
+            <br>
+            Handledningen fungerar också som en viktig avlastning i ett emotionellt krävande yrke. Att sätta ord på svåra situationer tillsammans med en utomstående psykolog minskar känslan av ensamhet i yrkesrollen, förebygger stress och stärker förutsättningarna för att orka och må bra över tid.
+            <br>
+            <br>
+            <strong>Vad kan handledningen innehålla?</strong>
+            <br>
+            Upplägget utformas alltid efter deltagarnas behov och verksamhetens förutsättningar. Vanliga fokusområden är:
+            <ul>
+                <li>Komplexa ärenden: Reflektion kring svåra klient- eller elevärenden och yrkesmässiga dilemman.</li>
+                <li>Bemötande och gränssättning: Förhållningssätt i mötet med människor i utsatta livssituationer.</li>
+                <li>Grupprocesser och samarbete: Kommunikation, rollfördelning och psykologisk trygghet i arbetsgruppen.</li>
+                <li>Hållbart arbetsliv: Hantering av stress, emotionell belastning och återhämtning.</li>
+                <li>Yrkesroll och ledarskap: Utveckling av professionell kompetens och trygghet i rollen.</li>
+            </ul>
+            <strong>Olika former av handledning</strong>
+            <br>
+            Beroende på uppdragets karaktär erbjuder jag både individuell handledning, personal- och grupphandledning samt chefshandledning med olika inriktningar:
+            <ul>
+                <li>Klinisk handledning (KBT, ACT &amp; MI): För behandlare och vårdpersonal med fokus på psykologisk bedömning, behandling och professionellt bemötande utifrån evidensbaserade metoder.</li>
+                <li>Pedagogisk handledning: För personal inom exempelvis skola, socialtjänst och omsorg. Fokus ligger på lärande i vardagen, bemötandefrågor och hur kunskap omsätts i praktiken.</li>
+                <li>Chefshandledning och ledarskap: Stöd för chefer och ledare som vill utveckla sin kommunikation, hantera komplexa personalfrågor och bygga ett tryggt, flexibelt och hållbart ledarskap.</li>
+            </ul>
+            <strong>Mitt arbetssätt</strong>
+            <br>
+            Som legitimerad psykolog kombinerar jag klinisk erfarenhet och psykologisk kunskap med ett strukturerat och utvecklingsinriktat arbetssätt. Jag lägger stor vikt vid att skapa ett tillåtande samtalsklimat där det är tryggt att utforska osäkerhet och pröva nya perspektiv. Målet är att handledningen ska vara både fördjupande och konkret – så att insikterna gör direkt nytta i ert dagliga arbete.
+            <br>
+            <br>
+            <strong>Så går det till</strong>
+            <ol>
+                <li>Inledande dialog: Vi börjar med ett kostnadsfritt samtal där vi går igenom era behov, önskemål och förutsättningar.</li>
+                <li>Gemensam planering: Vi sätter tydliga mål och bestämmer upplägg. Vanligtvis ses vi 1–2 gånger i månaden (90–180 minuter per tillfälle).</li>
+                <li>Genomförande och uppföljning: Vi startar handledningen utifrån era mål och utvärderar löpande för att säkerställa att innehållet ger rätt effekt.</li>
+            </ol>
+            <strong>Handledning på plats i Skaraborg eller digitalt</strong>
+            <br>
+            Jag tar uppdrag från både offentliga och privata verksamheter. Vi kan ses på plats hos er, i mina lokaler i Lidköping, eller digitalt via videosamtal oavsett var i landet ni befinner er.
+            <br>
+            <br>
+            Vill du veta mer? Välkommen att kontakta mig för en förutsättningslös dialog om hur handledning kan stärka dig, din arbetsgrupp eller din verksamhet.
+        `
+    },
+    {
+        id: 5,
+        name: "Föreläsningar, workshops och utbildning inom psykologi",
+        breifDescription: `
+            Föreläsningar, workshops och utbildning inom psykologi
+            <br>
+            <br>
+            Jag erbjuder inspirerande och kunskapshöjande föreläsningar och workshops för arbetsplatser, skolor, organisationer och föreningar i Lidköping, Skaraborg och resten av landet.
+            <br>
+            <br>
+            Med utgångspunkt i aktuell psykologisk forskning och klinisk erfarenhet förmedlar jag konkreta verktyg som stärker psykisk hälsa, samarbete och ett hållbart arbetsliv. Innehåll och upplägg skräddarsys alltid efter er målgrupp och era aktuella behov.
+        `,
+        description: `
+            <strong>Kunskap som gör skillnad i praktiken</strong>
+            <br>
+            En bra föreläsning eller utbildning ska inte bara inspirera för stunden, utan också ge nya perspektiv och hållbara arbetssätt över tid. Som legitimerad psykolog har jag bred klinisk erfarenhet och god inblick i arbetslivets krav och utmaningar. Jag strävar alltid efter att göra psykologisk kunskap tillgänglig, levande och relevant för just er verksamhet.
+            <br>
+            <br>
+            <strong>Exempel på teman och innehåll</strong>
+            <br>
+            Varje utbildningsinsats utformas efter er målgrupp, era behov och det sammanhang ni verkar i. Exempel på efterfrågade områden är:
+            <ul>
+                <li>Stress och hållbart arbetsliv: Förebyggande strategier, återhämtning och hantering av emotionell belastning.</li>
+                <li>Psykisk hälsa och ohälsa: Ökad kunskap för chefer och medarbetare om hur man uppmärksammar och bemöter psykisk ohälsa på arbetsplatsen.</li>
+                <li>Bemötande och kommunikation: Professionellt förhållningssätt och gränssättning i mötet med klienter, elever, patienter eller kunder.</li>
+                <li>Grupprocesser och psykologisk trygghet: Hur vi bygger välfungerande team, samarbete och ett tillåtande arbetsklimat.</li>
+                <li>Psykologiska perspektiv på beteenden: Förståelse för mänskliga reaktioner vid förändring, kris och höga krav.</li>
+            </ul>
+            <strong>Föreläsning, halvdagsutbildning eller workshop?</strong>
+            <br>
+            Beroende på vad ni vill uppnå kan vi lägga upp insatsen på olika sätt:
+            <ul>
+                <li>Inspirationsföreläsning (1–2 timmar): Ett kunskapshöjande och engagerande pass som väcker tankar och skapar gemensam förståelse, exempelvis på en konferens eller planeringsdag.</li>
+                <li>Interaktiv workshop: Ett praktiskt upplägg där vi varvar teori med reflektion, gruppdiskussioner och övningar kopplade till er egen vardag.</li>
+                <li>Skräddarsydd utbildning: Fördjupande insatser över en halv- eller heldag, eller en serie träffar för långsiktig kompetensutveckling.</li>
+            </ul>
+            <strong>Så går det till</strong>
+            <ol>
+                <li>Behovsanalys: Vi börjar med ett samtal där ni beskriver er verksamhet, målgruppen och vad ni hoppas att insatsen ska leda till.</li>
+                <li>Skräddarsytt förslag: Jag tar fram ett förslag på innehåll, upplägg och tidsomfattning anpassat efter era önskemål.</li>
+                <li>Genomförande: Utbildningen eller föreläsningen hålls på plats hos er i Lidköping, Skaraborg eller övriga landet – alternativt digitalt.</li>
+            </ol>
+            Planerar ni en utbildningsdag eller föreläsning? Välkommen att höra av dig för ett förutsättningslöst samtal så bollar vi idéer och tar fram ett upplägg som passar er.
         `
     }
+    */
 ]
